@@ -1,2 +1,2 @@
 
-https://github.com/Blockunity/Warning-List.wiki.git
+[Wiki](https://github.com/Blockunity/Warning-List.wiki.git)
